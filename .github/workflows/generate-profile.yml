@@ -18,6 +18,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # latest branch commit, even on "Re-run jobs"
 
       - uses: actions/setup-python@v5
         with:
