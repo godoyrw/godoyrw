@@ -26,8 +26,8 @@ def render(stats: dict, metrics: list, theme: dict) -> str:
         icon_path = METRIC_ICONS.get(key, "")
         delay = f"{i * 0.3}s"
 
-        cells.append(f'''    <g class="metric-cell" transform="translate({cx}, 95)">
-      <g transform="translate(-8, -30) scale(1)">
+        cells.append(f'''    <g class="metric-cell" transform="translate({cx}, 105)">
+      <g transform="translate(-8, -46)">
         <svg viewBox="0 0 16 16" width="16" height="16" fill="{icon_color}" class="metric-icon" style="animation-delay: {delay}">
           {icon_path}
         </svg>
