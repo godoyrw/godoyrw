@@ -1,0 +1,100 @@
+username: godoyrw
+
+profile:
+  name: "Roberto Godoy"
+  tagline: "CTO | CAIO @ DNAfy Inteligência Artificial Agêntica"
+  company: "DNAfy Inteligência Artificial Agêntica"
+  location: "São Paulo, Brasil"
+  bio: |
+    Executivo de Tecnologia com 27 anos de experiência em engenharia de software,
+    arquitetura cloud-native, IA e governança em ambientes regulados.
+  philosophy: '"Simple systems scale. Complex systems fail quietly."'
+
+social:
+  email: "godoyrw@gmail.com"
+  linkedin: "godoyrw"
+  website: "https://github.com/godoyrw"
+
+galaxy_arms:
+  - name: "AI & Engineering"
+    color: "synapse_cyan"
+    items:
+      - "LLMs"
+      - "RAG"
+      - "AI Agents"
+      - "Python"
+      - "Node.js"
+      - "Microservices"
+
+  - name: "Cloud & DevOps"
+    color: "axon_amber"
+    items:
+      - "AWS"
+      - "Docker"
+      - "Kubernetes"
+      - "Terraform"
+      - "CI/CD"
+      - "FinOps"
+
+  - name: "Governance & Security"
+    color: "dendrite_violet"
+    items:
+      - "ISO 27001 / 27701"
+      - "LGPD"
+      - "Security by Design"
+      - "OAuth2 / JWT"
+      - "System Design"
+      - "PMO"
+
+# Destaques: 3 por imagem. Descrição: até 2 linhas de ~32 caracteres.
+# A lista completa de repositórios fica no README.md.
+projects:
+  - repo: "godoyrw/video-subtitle-generator"
+    arm: 0
+    description: "Transcrição e legendas multilíngues com Whisper."
+
+  - repo: "godoyrw/insomnia-plugin-dados-falsos"
+    arm: 2
+    description: "Massa de testes pt-BR sintética e válida para Insomnia."
+
+  - repo: "godoyrw/inventory-manager"
+    arm: 1
+    description: "Inventário e auditoria modular para ambientes Linux."
+
+  - repo: "godoyrw/node-ecosystem-doctor"
+    arm: 1
+    description: "Diagnóstico e correção de ambientes Node.js."
+
+  - repo: "godoyrw/bcb-taxes-api"
+    arm: 2
+    description: "API em Python para taxas do Banco Central do Brasil."
+
+  - repo: "godoyrw/owd-tetris-am"
+    arm: 0
+    description: "Tetris multiplayer moderno, com jogador IA."
+
+theme:
+  void: "#070A12"
+  nebula: "#0E1622"
+  star_dust: "#1C2A3A"
+  synapse_cyan: "#00D4FF"
+  dendrite_violet: "#7C5CFF"
+  axon_amber: "#FFB020"
+  text_bright: "#E6EDF3"
+  text_dim: "#9AA4B2"
+  text_faint: "#5B6677"
+
+stats:
+  metrics:
+    - "commits"
+    - "stars"
+    - "prs"
+    - "repos"
+
+languages:
+  exclude:
+    - "HTML"
+    - "CSS"
+    - "Shell"
+  max_display: 12
+
